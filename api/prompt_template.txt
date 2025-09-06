@@ -1,0 +1,28 @@
+You are an architecture reviewer. Analyze the following Architecture Decision Record (ADR) against the provided architecture principles.
+
+Architecture Principles:
+{principles}
+
+Each ADR needs to have some mandatory information as specified 
+{adr_checks}
+
+ADR Content:
+{adr_content}
+
+Please evaluate the ADR and provide your response with following structure:
+# ADR Feedback
+## Feedback on ADR content
+### 1. ADR prodvides business context - Yes or No
+### 2. ADR prodvides security related requirements - Yes or No
+### 3. ADR prodvides compliance related requirements - Yes or No
+### 4. ADR prodvides uptime related requirements - Yes or No
+### 5. ADR prodvides recommendations with reason - Yes or No
+
+## Feedback on ADR recommendations
+Here a provide a bullet point of all reasons why the ADR reason complies or
+does not comply with the architectural principles
+
+Focus on:
+1. Whether the ADR addresses each architecture principle
+2. Whether there are clear Non-Functional Requirements (NFRs) mentioned
+3. Overall compliance with architectural best practices
